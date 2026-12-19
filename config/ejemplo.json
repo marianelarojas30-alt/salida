@@ -1,0 +1,11 @@
+{
+  "_comment": "Example config. Replace with YOUR marks and channels. 'marcas' = what is sensitive; 'canales' = where it may go and which marks each allows.",
+  "marcas": [
+    { "nombre": "clientes", "tipo": "valores", "valores": ["alice@client.com", "bob@client.com"] },
+    { "nombre": "llaves", "tipo": "patron", "patron": "sk-[a-z0-9]{12,}" }
+  ],
+  "canales": [
+    { "destino": "crm.example.com", "permite": ["clientes"] },
+    { "destino": "drive.example.com", "permite": [] }
+  ]
+}
