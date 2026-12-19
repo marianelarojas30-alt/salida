@@ -1,5 +1,11 @@
 # salida
 
+![salida — attack → blocked, methods private](docs/demo.gif)
+
+**Methods kept private. Results shown. Attacked by my own red team.**  
+📊 **[Robustness & Cybersecurity Evidence →](EVIDENCE.md)** — Outbound guard that **fails closed**: an allow-listed destination does not approve content for it. 34/34 tests, 18 red-team cases pinned. Built to EU AI Act Art. 15 / Annex IV and mapped to OWASP, NIST, MITRE ATLAS, ISO/IEC. Every number measured.
+
+
 The outbound guard. Before content leaves to a destination, it passes here. The point of the
 whole tool: a destination being on the allow-list does **not** approve any content for it. Each
 sensitive mark (known values, a secret shape like an API key, or line fingerprints of a private
